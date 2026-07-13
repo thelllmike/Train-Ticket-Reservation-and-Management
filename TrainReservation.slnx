@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BookingService.Api/BookingService.Api.csproj" />
+    <Project Path="src/TrainReservation.Client/TrainReservation.Client.csproj" />
+    <Project Path="src/TrainReservation.Contracts/TrainReservation.Contracts.csproj" />
+    <Project Path="src/TrainReservation.Domain/TrainReservation.Domain.csproj" />
+    <Project Path="src/TrainReservation.Repository/TrainReservation.Repository.csproj" />
+    <Project Path="src/TrainService.Api/TrainService.Api.csproj" />
+  </Folder>
+</Solution>
